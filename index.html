@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Buchet pentru Tine</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/style_scrisoare.css">
+    <link rel="stylesheet" href="style/style_player.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="lock-screen" class="screen">
+        <div class="lock-container">
+            <h2>From: Zoey <br> For: Jim</h2>
+            <div class="lock-icon">🔒</div>
+            <div id="pin-display" class="pin-dots">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            
+            <div class="keypad">
+                <button onclick="pressKey(1)">1</button>
+                <button onclick="pressKey(2)">2</button>
+                <button onclick="pressKey(3)">3</button>
+                <button onclick="pressKey(4)">4</button>
+                <button onclick="pressKey(5)">5</button>
+                <button onclick="pressKey(6)">6</button>
+                <button onclick="pressKey(7)">7</button>
+                <button onclick="pressKey(8)">8</button>
+                <button onclick="pressKey(9)">9</button>
+                <button class="empty"></button>
+                <button onclick="pressKey(0)">0</button>
+                <button onclick="clearPin()">⌫</button>
+            </div>
+        </div>
+    </div>
+
+   <div id="flower-transition" class="flower-overlay hidden">
+        <div class="flower-group left-side" id="left-flower-group"></div>
+        <div class="flower-group right-side" id="right-flower-group"></div>
+    </div>
+
+        
+    <div id="main-content" class="screen hidden">
+    <div class="content-wrapper">
+        
+        <div class="first-view-zone">
+            <div class="player-wrapper">
+    <div class="vinyl-disk" id="vinyl-disk">
+        <div class="vinyl-center"></div>
+    </div>
+
+    <div class="music-player">
+        <div class="player-info">
+            <h3 id="track-title">Titlu Melodie</h3>
+            <p id="track-artist">Artist</p>
+        </div>
+        
+        <div class="progress-container" id="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        
+       <div class="player-controls">
+    <button id="prev-btn" class="control-btn"><span>&#10094;&#10094;</span></button>
+    
+    <button id="play-btn" class="control-btn main-btn">
+        <div class="play-icon"></div>
+    </button>
+    
+    <button id="next-btn" class="control-btn"><span>&#10095;&#10095;</span></button>
+</div>
+        
+        <ul class="playlist" id="playlist-container"></ul>
+        <audio id="audio-element" src=""></audio>
+    </div>
+</div>
+            
+
+            <div class="envelope-wrapper" onclick="this.classList.toggle('open')">
+                <div class="envelope">
+                    <div class="flap"></div>
+                    <div class="front"></div>
+                    <div class="left-flap"></div>
+                    <div class="right-flap"></div>
+                    <div class="letter">
+                        <div class="letter-text">Scrisoarea ta romantică...</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="scroll-message-zone">
+            <div class="bottom-left-message">
+                <p>✨ „Aici poți scrie un text special, un citat drag vouă sau un mic indiciu care apare doar când persoana iubită explorează pagina făcând scroll în jos...”</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
